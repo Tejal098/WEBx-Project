@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | College Internship & Placement Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            College Internship & Placement Portal
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="dashboard.html">Dashboard</a></li>
+
+            <li><a href="jobs.html">Jobs</a></li>
+
+            <li><a href="applications.html">Applications</a></li>
+
+            <li><a href="profile.html">Profile</a></li>
+
+            <li><a href="admin.html">Admin</a></li>
+
+            <li><a href="#" id="logoutBtn">Logout</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- Dashboard Section -->
+
+    <section class="dashboard">
+
+        <div class="dashboard-header">
+
+            <h1 id="welcomeText">
+                Welcome
+            </h1>
+
+            <p>
+                Track your placement progress and opportunities
+            </p>
+
+        </div>
+
+        <!-- Statistics Cards -->
+
+        <div class="stats-container">
+
+            <div class="stat-card">
+
+                <h3>Total Applications</h3>
+
+                <p id="applicationsCount">0</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3>Resume Score</h3>
+
+                <p id="resumeScore">0%</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3>Placement Readiness</h3>
+
+                <p id="placementReadiness">
+                    0%
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Skills Section -->
+
+        <div class="dashboard-card">
+
+            <h2>Your Skills</h2>
+
+            <div id="skillsContainer"></div>
+
+        </div>
+
+        <!-- Notifications -->
+
+        <div class="dashboard-card">
+
+            <h2>Notifications</h2>
+
+            <ul class="notification-list" id="notificationList">
+                <li>New Frontend Developer job available</li>
+
+                <li>Complete more projects to improve resume score</li>
+
+                <li>Practice aptitude for better placement readiness</li>
+
+            </ul>
+
+        </div>
+
+        <!-- Opportunity Support Section -->
+
+        <div class="dashboard-card">
+
+            <h2>Recommended Opportunities</h2>
+
+            <div id="opportunitiesContainer">
+
+            </div>
+
+        </div>
+
+        <!-- Resume Analyzer Section -->
+
+        <div class="dashboard-card">
+
+            <h2>Resume Analyzer</h2>
+
+            <div class="resume-analysis">
+
+                <div class="resume-score-box">
+
+                    <h3>Resume Score</h3>
+
+                    <p id="resumeAnalyzerScore">
+                        0%
+                    </p>
+
+                </div>
+
+                <div class="resume-suggestions">
+
+                    <h3>Suggestions</h3>
+
+                    <ul id="suggestionsList">
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Dashboard Analytics -->
+
+        <div class="dashboard-card">
+
+            <h2>Application Statistics</h2>
+
+            <div class="chart-container">
+
+                <canvas id="applicationsChart"></canvas>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <script src="dashboard.js"></script>
+    <script src="common.js"></script>
+
+</body>
+
+</html>

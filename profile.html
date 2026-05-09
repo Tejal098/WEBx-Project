@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Profile | College Internship & Placement Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+          College Internship & Placement Portal
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="dashboard.html">Dashboard</a></li>
+
+            <li><a href="jobs.html">Jobs</a></li>
+
+            <li><a href="applications.html">Applications</a></li>
+
+            <li><a href="profile.html">Profile</a></li>
+
+            <li><a href="admin.html">Admin</a></li>
+
+            <li><a href="#" id="logoutBtn">Logout</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- Profile Section -->
+
+    <section class="profile-section">
+
+        <div class="profile-header">
+
+            <h1>Student Profile</h1>
+
+            <p>
+                Manage your skills, projects, and resume details
+            </p>
+
+        </div>
+
+        <!-- Profile Card -->
+
+        <div class="profile-card">
+
+            <h2>Basic Details</h2>
+
+            <div class="profile-info">
+
+                <p>
+                    <strong>Name:</strong>
+                    <span id="studentName"></span>
+                </p>
+
+                <p>
+                    <strong>Email:</strong>
+                    <span id="studentEmail"></span>
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Skills -->
+
+        <div class="profile-card">
+
+            <h2>Skills</h2>
+
+            <div id="skillsContainer"></div>
+
+        </div>
+
+        <!-- Projects -->
+
+        <div class="profile-card">
+
+            <h2>Projects</h2>
+
+            <textarea id="projectsInput" placeholder="Enter your projects">
+            </textarea>
+
+        </div>
+
+        <!-- Resume Details -->
+
+        <div class="profile-card">
+
+            <h2>Resume Details</h2>
+
+            <textarea id="resumeInput" placeholder="Enter resume summary">
+            </textarea>
+
+        </div>
+
+        <div class="profile-card">
+
+            <h2>Resume Upload</h2>
+
+            <input type="file" id="resumeFile">
+
+            <p style="margin-top:10px;color:#6b7280;">
+                Upload your resume document
+            </p>
+
+        </div>
+
+        <!-- Save Button -->
+
+        <button id="saveBtn" class="save-btn">
+            Save Profile
+        </button>
+
+        <p id="message"></p>
+
+    </section>
+
+    <script src="profile.js"></script>
+    <script src="common.js"></script>
+
+</body>
+
+</html>

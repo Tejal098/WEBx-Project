@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jobs | College Internship & Placement Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            College Internship & Placement Portal
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="dashboard.html">Dashboard</a></li>
+
+            <li><a href="jobs.html">Jobs</a></li>
+
+            <li><a href="applications.html">Applications</a></li>
+
+            <li><a href="profile.html">Profile</a></li>
+
+            <li><a href="admin.html">Admin</a></li>
+
+            <li><a href="#" id="logoutBtn">Logout</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- Jobs Section -->
+
+    <section class="jobs-section">
+
+        <div class="jobs-header">
+
+            <h1>Available Job Opportunities</h1>
+
+            <p>
+                Explore jobs and match your skills with company requirements
+            </p>
+
+        </div>
+
+        <!-- Search & Filter -->
+
+        <div class="job-controls">
+
+            <input type="text" id="searchInput" placeholder="Search jobs...">
+
+            <select id="filterSelect">
+
+                <option value="All">All Skills</option>
+
+                <option value="HTML">HTML</option>
+
+                <option value="CSS">CSS</option>
+
+                <option value="JavaScript">JavaScript</option>
+
+                <option value="Python">Python</option>
+
+            </select>
+
+        </div>
+
+        <!-- Jobs Container -->
+
+        <p style="
+            margin-bottom:20px;
+            color:#64748b;
+            font-weight:500;
+            ">
+            Showing real-time internship and placement opportunities
+            for students.
+        </p>
+
+        <div id="jobsContainer" class="jobs-container">
+
+        </div>
+
+    </section>
+
+    <script src="jobs.js"></script>
+    <script src="common.js"></script>
+
+</body>
+
+</html>

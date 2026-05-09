@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Panel | College Internship & Placement Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            College Internship & Placement Portal
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="dashboard.html">Dashboard</a></li>
+
+            <li><a href="jobs.html">Jobs</a></li>
+
+            <li><a href="applications.html">Applications</a></li>
+
+            <li><a href="profile.html">Profile</a></li>
+
+            <li><a href="admin.html">Admin</a></li>
+
+            <li><a href="#" id="logoutBtn">Logout</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- Admin Section -->
+
+    <section class="admin-section">
+
+        <div class="admin-header">
+
+            <h1>TPO / Company Review Panel</h1>
+
+            <p>
+                Post opportunities and review student applications
+            </p>
+
+        </div>
+
+        <!-- Add Job Form -->
+
+        <div class="admin-card">
+
+            <h2>Add New Job</h2>
+
+            <form id="jobForm">
+
+                <div class="input-group">
+
+                    <label>Job Title</label>
+
+                    <input type="text" id="jobTitle" placeholder="Frontend Developer">
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Company Name</label>
+
+                    <input type="text" id="companyName" placeholder="Tech Solutions">
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Location</label>
+
+                    <input type="text" id="jobLocation" placeholder="Pune">
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Salary</label>
+
+                    <input type="text" id="jobSalary" placeholder="5 LPA">
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Required Skills</label>
+
+                    <input type="text" id="jobSkills" placeholder="HTML, CSS, JavaScript">
+
+                </div>
+
+                <button type="submit" class="form-btn">
+
+                    Add Job
+
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- Job List -->
+
+        <div class="admin-card">
+
+            <h2>Manage Jobs</h2>
+
+            <div id="adminJobsContainer"></div>
+            <!-- Application Status Management -->
+
+            <div class="admin-card">
+
+                <h2>Company Application Review</h2>
+
+                <div id="applicationsAdminContainer"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="admin.js"></script>
+    <script src="common.js"></script>
+
+</body>
+
+</html>
